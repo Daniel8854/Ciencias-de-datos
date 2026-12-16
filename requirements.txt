@@ -6,3 +6,5 @@ python-dotenv
 jupyter
 matplotlib
 seaborn
+scikit-learn
+scipy
